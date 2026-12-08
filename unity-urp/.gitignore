@@ -1,0 +1,19 @@
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/obj/
+/Build/
+/Builds/
+*.csproj
+*.sln
+*.slnx
+*.user
+.vs/
+.idea/
+# produced by DriveChain > Build AAA URP Setup (regenerate any time)
+/Assets/DriveChainGenerated/
+/Assets/DriveChainGenerated.meta
+# native core and car files are copied in by tools/unity_sync.sh
+/Assets/Plugins/x86_64/*drivechain*
+/Assets/StreamingAssets/cars/*.ini
