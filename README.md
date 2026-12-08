@@ -66,6 +66,7 @@ DriveChain has a C core with a Unity frontend (P/Invoke) and a raylib test drive
 | demo/ | raylib/SDL2 test drive: proving ground, FFB, gamepad arms layer, JSON-lines driver port. |
 | tools/ | Test-harness and pipeline tools (see below). |
 | unity/ | `DriveChain.cs` (P/Invoke and MonoBehaviour), `DriveChainDriverBridge.cs`, `AbiTest.cs`. |
+| unity-urp/ | Unity 6.7 URP project: one-click photoreal render setup, proving-ground scene and graphics tiers around the `unity/` scripts (a local UPM package). See unity-urp/README.md and docs/UNITY_URP_VISUALS.md. |
 | tests/ | `dc_tests.c` (physics test suite), `plot.py` |
 | cars/ | `mx5_na.ini` (public NA Miata reference) and `hatch_fwd.ini` |
 | results/ | Committed test CSV/PNG summaries |

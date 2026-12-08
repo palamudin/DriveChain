@@ -1,0 +1,7 @@
+{
+  "name": "com.palamudin.drivechain",
+  "version": "0.1.0",
+  "displayName": "DriveChain",
+  "description": "DriveChain vehicle core bindings (P/Invoke), plug-in driver bridge. The native library (drivechain.dll / libdrivechain.so) is built from core/ and copied into the Unity project's Assets/Plugins/x86_64.",
+  "unity": "6000.3"
+}
